@@ -1,2 +1,2 @@
 # Blue-Screen-of-Justice
-SMU LIT Hackathon Solution
+Test test
